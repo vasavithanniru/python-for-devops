@@ -1,3 +1,3 @@
-text = "Python is awesome"
-length = len(text)
-print("Length of the string:", length)
+text = "Python is awesomeeeee"
+length=len(text)
+print('total letters:', length)
