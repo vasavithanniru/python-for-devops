@@ -93,4 +93,6 @@ print(f"Updated Port: {port}")
 print(f"Updated HTTPS Enabled: {is_https_enabled}")
 ```
 
+Python is an interpreted, sequential language. A variable does not keep a history of its previous values—it always holds whatever value was assigned to it most recently above the current line of code.
+
 In this example, we use variables to store and manipulate configuration data for a web server. This allows us to easily update and manage the server's configuration in a DevOps context.
