@@ -6,10 +6,10 @@ In Python, a variable is a named storage location used to store data. Variables 
 
 ```python
 # Assigning a value to a variable
-my_variable = 42
+my_variable = 43
 
 # Accessing the value of a variable
-print(my_variable)  # Output: 42
+print(my_variable)  # Output: 43
 ```
 
 ### Variable Scope and Lifetime:
