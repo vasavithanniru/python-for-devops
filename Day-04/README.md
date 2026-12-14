@@ -98,6 +98,21 @@ Python workspaces refer to the environment in which you develop and run your Pyt
 
 Python workspaces can be local or virtual environments. A local environment is the system-wide Python installation, while a virtual environment is an isolated environment for a specific project. You can create virtual environments using tools like `virtualenv` or `venv`.
 
+Virtual environment
+------------------------------
+
+1.Install virtual environment
+  Pip install virtualenv
+2.create folders for different projects
+  Python -m venv project-abc
+  Python -m venv project-xyz
+3.To connect/work for a particular environment
+  source project-abc/bin/activate
+  source project-xyz/bin/activate
+4. To come out of virtual environment
+   deactivate
+
+
 **Example:**
 
 ```bash
@@ -112,3 +127,4 @@ source myenv/bin/activate
 ```
 
 Once activated, you work in an isolated workspace with its Python interpreter and library dependencies.
+
