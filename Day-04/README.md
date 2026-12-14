@@ -101,6 +101,7 @@ Python workspaces can be local or virtual environments. A local environment is t
 Virtual environment
 ------------------------------
 
+```
 1.Install virtual environment
   Pip install virtualenv
 2.create folders for different projects
@@ -111,7 +112,7 @@ Virtual environment
   source project-xyz/bin/activate
 4. To come out of virtual environment
    deactivate
-
+```
 
 **Example:**
 
